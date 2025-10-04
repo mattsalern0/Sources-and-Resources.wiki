@@ -1,1 +1,6 @@
-Here's where I'll post all the sources I used in researching for my videos.
+# Here's where I'll post all the sources I used in researching for my videos.  
+When I studied journalism, I quickly learned that my dream of putting out the right information in an unbiased manner to change people's minds just isn't realistic in the Information Era--or is it now the AI Era? I don't really know anymore. Regardless, with so much information being blasted directly into the nightmare slab in our pockets every second of every day, it's really easy to get overwhelmed and tune out of the news. I get that. That's why I started this new endeavor--breaking down the complicated world of Washington politics and the systems that run our country in a way that anyone can understand.  
+
+Let me make one thing clear: **I am not a journalist.** Real journalists work tirelessly to find sources, parse what's real and what's bullshit, and put together and publish a story. I have _huge_ respect for actual journalists as I rely on their work to a) create MY work and b) to keep tabs on what's happening in the world.  
+
+If you're on this page, then congratulations, you're part of the select few in my audience who want to go deeper and learn more about these topics for themselves. There's a small part of me that still believes in that dream I once had, so if you're on this page, thank you for taking the time out of your day to care about what's happening in this country and fulfilling that dream.
