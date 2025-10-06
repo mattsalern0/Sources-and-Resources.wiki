@@ -1,3 +1,11 @@
+# Headlines 9/24 - 10/5
+https://abcnews.go.com/Politics/live-updates/government-shutdown-live-updates/?id=126242587  
+https://www.foxnews.com/media/top-senate-republican-reveals-why-democrats-stuck-shutdown-reaches-day-five  
+https://www.msnbc.com/opinion/msnbc-opinion/trump-prescription-drug-prices-plan-pfizer-rcna234814  
+https://abcnews.go.com/US/wireStory/federal-appeals-court-rules-trump-administration-end-birthright-126203545  
+https://www.nytimes.com/2025/10/03/us/politics/abrego-garcia-vindictive-prosecution.html  
+https://www.youtube.com/watch?v=inuZ7mcNlq0  
+
 # ICE raids Chicago Apartments
 https://www.foxnews.com/us/dhs-says-ice-agents-chicago-suburb-boxed-10-cars-tensions-escalate  
 https://www.cnn.com/2025/10/03/us/chicago-apartment-ice-raid  
