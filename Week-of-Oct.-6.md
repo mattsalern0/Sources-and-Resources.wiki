@@ -1,4 +1,5 @@
 # CBS's Shift to the Right  
+https://www.bbc.com/news/articles/c3w4n8778q2o  
 https://en.wikipedia.org/wiki/Bari_Weiss#   
 https://www.axios.com/2025/10/06/bari-weiss-free-press-skydance-paramount-cbs-memo  
 
