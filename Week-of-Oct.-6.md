@@ -1,3 +1,7 @@
+# Halftime Show Divide & Is Bad Bunny an American (obviously he is wtf are we talking about)
+https://www.axios.com/2025/10/09/turning-point-usa-bad-bunny-rival-super-bowl-halftime-show  
+https://en.wikipedia.org/wiki/Bad_Bunny
+
 # CBS's Shift to the Right  
 https://www.bbc.com/news/articles/c3w4n8778q2o  
 https://en.wikipedia.org/wiki/Bari_Weiss#   
